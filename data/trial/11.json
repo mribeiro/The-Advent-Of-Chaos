@@ -1,0 +1,22 @@
+{
+  "day": 11,
+  "date": "2026-11-28",
+  "type": "news",
+  "frozenAt": "2026-11-29T01:20:09.291Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 6,
+    "headline": "College Board confirms breach after students report unexpected password changes",
+    "summary": "College Board says threat actors gained access to its account registration and financial aid application systems. Students reported unexpected password changes over the Thanksgiving holiday, which prompted the disclosure.",
+    "chaosTwist": "Santa's naughty list now has a login page, and someone on it changed the password before the cookies were even out of the oven.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
