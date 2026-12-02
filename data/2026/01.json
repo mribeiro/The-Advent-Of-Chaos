@@ -1,0 +1,27 @@
+{
+  "day": 1,
+  "date": "2026-12-01",
+  "type": "news",
+  "frozenAt": "2026-12-02T00:44:22.297Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 6,
+    "headline": "UK benefits system melts down after suspected AI-assisted hackers compromise DWP",
+    "summary": "UK ministers have blamed AI-assisted hackers for an outage that has left the benefits system in a meltdown. The Department for Work and Pensions was compromised last week in an attack that likely relied on artificial intelligence tools, and officials have ordered three security reviews. No timeline has been given for restoring online services.",
+    "chaosTwist": "Even Santa's sleigh would be grounded if the elves' benefits system went down, and this naughty hacker has earned a lump of coal for the pensions department.",
+    "naughtyLevel": 5,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+        "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+        "outlet": "The Register"
+      },
+      {
+        "title": "UK probes suspected AI-powered cyberattack on pensions department",
+        "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
