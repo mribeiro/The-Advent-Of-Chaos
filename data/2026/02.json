@@ -1,0 +1,27 @@
+{
+  "day": 2,
+  "date": "2026-12-02",
+  "type": "news",
+  "frozenAt": "2026-12-03T07:30:36.595Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "IDScan.net breach exposes scans of over 153 million driver's licenses",
+    "summary": "Digital scans of more than 153 million driver's licenses from people in the United States and Canada were exposed in a data breach at IDScan.net. US lawmakers in both the House and Senate are now investigating the data security and privacy practices of leading ID verification companies. A separate study also found that many vendors in the ID verification kiosk market do not adequately protect data.",
+    "chaosTwist": "Santa's naughty list just got a lot longer, and the elves at IDScan have some serious explaining to do before Congress comes knocking.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Lawmakers Probe Data Security at ID Verification Firms",
+        "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+        "outlet": "Krebs on Security"
+      },
+      {
+        "title": "Lawmakers Probe Data Security at ID Verification Firms",
+        "url": "https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
