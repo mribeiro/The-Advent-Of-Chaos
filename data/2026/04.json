@@ -1,0 +1,22 @@
+{
+  "day": 4,
+  "date": "2026-12-04",
+  "type": "news",
+  "frozenAt": "2026-12-04T06:51:16.503Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "DoorDash discloses customer data breach carried out with AI-powered attack tools",
+    "summary": "DoorDash is notifying users that attackers breached its systems and stole customer information. According to the report, the threat actors used automated AI tools to carry out the intrusion. The provided details do not specify the number of affected customers or the exact data involved.",
+    "chaosTwist": "Even Santa's sleigh-delivery app couldn't keep the AI bandits from raiding the cookie jar, so the elves are now double-checking every dasher's delivery route.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}

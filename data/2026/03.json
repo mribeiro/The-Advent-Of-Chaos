@@ -1,0 +1,27 @@
+{
+  "day": 3,
+  "date": "2026-12-03",
+  "type": "news",
+  "frozenAt": "2026-12-04T06:51:16.503Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Foxconn confirms cyberattack as WhiteArmor extortion crew demands $15 million",
+    "summary": "Apple supplier Foxconn has confirmed a cyberattack on its servers. The WhiteArmor ransomware group claims to have stolen about 55 GB of recruitment and employee records and is demanding roughly $15 million. Foxconn says its operations continue as usual.",
+    "chaosTwist": "Even Santa's elves can't wrap up a $15 million ransom note, so WhiteArmor's gift list is definitely going on the naughty list.",
+    "naughtyLevel": 4,
+    "category": "ransomware",
+    "sources": [
+      {
+        "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+        "outlet": "The Register"
+      },
+      {
+        "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+        "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+        "outlet": "SecurityWeek"
+      }
+    ]
+  }
+}
