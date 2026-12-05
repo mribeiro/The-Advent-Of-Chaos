@@ -1,0 +1,22 @@
+{
+  "day": 5,
+  "date": "2026-12-05",
+  "type": "news",
+  "frozenAt": "2026-12-05T20:33:39.062Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Hackers steal data from Woolworths Everyday Rewards database, up to 14 million members affected",
+    "summary": "Attackers stole names, dates of birth, addresses and other details from a Woolworths database holding Everyday Rewards member information. The breach could affect up to 14 million customers, potentially making it Australia's biggest ever data breach.",
+    "chaosTwist": "Santa checked his list twice, and somehow the naughty hackers got a peek at 14 million rewards cards before the elves could stop them.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
+        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed",
+        "outlet": "Graham Cluley"
+      }
+    ]
+  }
+}
