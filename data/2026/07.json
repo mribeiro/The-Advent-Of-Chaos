@@ -1,0 +1,37 @@
+{
+  "day": 7,
+  "date": "2026-12-07",
+  "type": "news",
+  "frozenAt": "2026-12-07T15:28:43.251Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Microsoft Exchange zero-day CVE-2026-145693 actively exploited with no patch yet",
+    "summary": "Attackers are exploiting an unpatched cross-site scripting flaw in Outlook Web Access on on-premises Exchange Server, tracked as CVE-2026-145693 and rated CVSS 9.3. A crafted email can run malicious JavaScript in a victim's webmail session when it is opened under certain conditions. Microsoft has shared mitigations while a fix is still pending.",
+    "chaosTwist": "Santa's naughty list now includes a sneaky email that tries to slip into webmail sessions and wrap its gifts in malicious JavaScript.",
+    "naughtyLevel": 4,
+    "category": "exploited-vulnerability",
+    "sources": [
+      {
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "outlet": "The Hacker News"
+      },
+      {
+        "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+        "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+        "outlet": "Help Net Security"
+      },
+      {
+        "title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
+        "url": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
+        "outlet": "Infosecurity Magazine"
+      },
+      {
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
