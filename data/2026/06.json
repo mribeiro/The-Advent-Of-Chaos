@@ -1,0 +1,27 @@
+{
+  "day": 6,
+  "date": "2026-12-06",
+  "type": "news",
+  "frozenAt": "2026-12-07T03:32:34.247Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Principal Financial Group takes systems offline after cyberattack, disrupting customer service",
+    "summary": "Insurance and retirement firm Principal Financial Group suffered a security breach that led it to shut down all of its systems. Customers faced service disruptions over several days, including outages on the company's website. Principal serves roughly 83 million customers worldwide.",
+    "chaosTwist": "Santa's naughty list just got a lot longer, and this time the sleigh's GPS went dark for a few days.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
+        "outlet": "DataBreaches.net"
+      },
+      {
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
