@@ -1,0 +1,32 @@
+{
+  "day": 8,
+  "date": "2026-12-08",
+  "type": "news",
+  "frozenAt": "2026-12-08T18:34:16.207Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Australia Post breach exposes data of 5 million customers and 335,000 staff",
+    "summary": "Australia Post disclosed a data breach in which attackers accessed information on about five million customers and 335,000 current and former employees. According to The Record, the stolen employee data included salary information and retirement fund names. The incident has been reported by several outlets.",
+    "chaosTwist": "Santa's elves were already busy sorting letters, but these thieves went through the whole sack and even peeked at the payroll ledger.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Australia Post Breach Hits Five Million Customers and Staff",
+        "url": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+        "outlet": "Infosecurity Magazine"
+      },
+      {
+        "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+        "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+        "outlet": "The Record"
+      },
+      {
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
