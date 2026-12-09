@@ -1,0 +1,37 @@
+{
+  "day": 9,
+  "date": "2026-12-09",
+  "type": "news",
+  "frozenAt": "2026-12-09T21:08:24.123Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "NemesIIS flaw in Windows IIS and ASP.NET is hit by attackers within hours of disclosure",
+    "summary": "Microsoft patched CVE-2026-142748, dubbed NemesIIS, a critical flaw in classic ASP.NET on IIS that allows code execution without logging in using a single HTTP request. Researchers reported exploitation attempts and active attacks within hours of the December Patch Tuesday fixes. Administrators running unpatched IIS servers with ASP.NET enabled are exposed, and the flaw was described as affecting millions of internet-facing hosts.",
+    "chaosTwist": "Santa's elves found the North Pole's web server had a one-request backdoor, so the naughty list suddenly got a lot longer, and the bad actors went straight to the top of it.",
+    "naughtyLevel": 4,
+    "category": "exploited-vulnerability",
+    "sources": [
+      {
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+        "outlet": "SecurityWeek"
+      },
+      {
+        "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+        "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+        "outlet": "The Register"
+      },
+      {
+        "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+        "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+        "outlet": "The Record"
+      },
+      {
+        "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+        "url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
+        "outlet": "Help Net Security"
+      }
+    ]
+  }
+}
