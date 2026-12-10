@@ -1,0 +1,27 @@
+{
+  "day": 10,
+  "date": "2026-12-10",
+  "type": "news",
+  "frozenAt": "2026-12-10T10:27:14.376Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Cyberattacks hit unemployment systems in at least 17 US states, forcing portal shutdowns",
+    "summary": "Attacks on unemployment insurance systems have reached at least 17 US states over six days, and at least seven states have taken their portals offline. The Texas Workforce Commission confirmed a cyber incident behind a days-long outage and reported hijacked claimant accounts. The US Labor Department has opened a criminal investigation.",
+    "chaosTwist": "Santa's elves were asked to check the naughty list, but someone wandered into the unemployment office and started claiming everyone's sleigh benefits.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "outlet": "BleepingComputer"
+      },
+      {
+        "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
+        "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
