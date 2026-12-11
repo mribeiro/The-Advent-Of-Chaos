@@ -1,0 +1,32 @@
+{
+  "day": 11,
+  "date": "2026-12-11",
+  "type": "news",
+  "frozenAt": "2026-12-11T23:36:40.336Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "GitHub confirms customer data stolen in May supply-chain attack on 4,300 internal repos",
+    "summary": "GitHub has confirmed that attackers copied about 4,300 of its internal repositories during a May 2026 supply-chain attack. A third-party review found names, business contacts and account details in some of those repositories. Affected enterprise customers were notified after GitHub published its completed review.",
+    "chaosTwist": "Someone sneaked into Santa's workshop and copied 4,300 repos, so the elves are now forced to pull their own sleigh-side commits off the naughty list.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+        "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+        "outlet": "SecurityWeek"
+      },
+      {
+        "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+        "outlet": "The Hacker News"
+      },
+      {
+        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
