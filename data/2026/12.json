@@ -1,0 +1,22 @@
+{
+  "day": 12,
+  "date": "2026-12-12",
+  "type": "news",
+  "frozenAt": "2026-12-13T06:27:41.133Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 6,
+    "headline": "APEXX payment provider breach exposes data of about 500,000 Ryanair customers",
+    "summary": "Ryanair says a breach at third-party payment service provider APEXX exposed personal data of roughly 500,000 customers. The exposed data includes names, contact details and booking reference numbers. The airline states that no payment information was affected.",
+    "chaosTwist": "Santa's naughty list just got a lot longer, and it's not even a sleigh ride away: someone unwrapped 500,000 booking references without asking for a boarding pass.",
+    "naughtyLevel": 3,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Data breach impacts 500k customers – Ryanair",
+        "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
