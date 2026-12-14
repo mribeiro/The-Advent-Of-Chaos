@@ -1,0 +1,22 @@
+{
+  "day": 13,
+  "date": "2026-12-13",
+  "type": "news",
+  "frozenAt": "2026-12-14T14:14:36.351Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 5,
+    "headline": "EVE Online breach links player characters to real-world identities",
+    "summary": "Icelandic developer Fenris Creations warned that a data breach affecting EVE Online players lets a threat actor connect in-game characters to real-world identities. The exposed data reportedly includes email addresses, usernames, character names, full names and dates of birth. The company says passwords and payment details were not included.",
+    "chaosTwist": "Santa's naughty list just got a lot more personal: the elves found out which spacefaring pilots are really who they claim to be.",
+    "naughtyLevel": 3,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "EVE Online data breach exposes players’ real-world identities",
+        "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
