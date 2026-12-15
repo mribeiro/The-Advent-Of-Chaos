@@ -1,0 +1,22 @@
+{
+  "day": 14,
+  "date": "2026-12-14",
+  "type": "news",
+  "frozenAt": "2026-12-15T11:31:29.651Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 6,
+    "headline": "Avant breach exposes identity and banking data of nearly 11 million people",
+    "summary": "US fintech company Avant disclosed a breach that exposed personal information of nearly 11 million people. The exposed data includes Social Security numbers, government ID numbers and banking information. An unauthorized third party reached company-held data by using a vendor's credentials.",
+    "chaosTwist": "Someone peeked into the stockings of 11 million people and found their Social Security numbers. Even the elves at the North Pole would have locked that sack tighter.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Avant breach exposes identity data on nearly 11 million people",
+        "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
