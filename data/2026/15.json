@@ -1,0 +1,27 @@
+{
+  "day": 15,
+  "date": "2026-12-15",
+  "type": "news",
+  "frozenAt": "2026-12-16T05:58:32.436Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 6,
+    "headline": "MetLife confirms breach exposing data on US group benefits portals",
+    "summary": "MetLife told the SEC that attackers hit systems tied to its employee benefits portals, prompting it to take some systems offline for several hours. The company says those systems are now running normally. A related report notes that the incident came amid a string of recent cyberattacks on life insurers.",
+    "chaosTwist": "Santa's naughty list now includes a benefits portal, so the elves will be filing a claim against the hackers' stockings.",
+    "naughtyLevel": 3,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+        "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+        "outlet": "The Record"
+      },
+      {
+        "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
+        "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
