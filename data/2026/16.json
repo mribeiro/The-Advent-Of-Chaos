@@ -1,0 +1,32 @@
+{
+  "day": 16,
+  "date": "2026-12-16",
+  "type": "news",
+  "frozenAt": "2026-12-16T17:17:19.931Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Attackers exploit max-severity SAP NetWeaver flaw to gain super user access",
+    "summary": "Attackers are actively exploiting CVE-2026-120017, a CVSS 10.0 SAML authentication bypass in SAP NetWeaver AS ABAP, according to Onapsis. The flaw lets unauthenticated attackers forge SAML responses and log in as any user, including the SAP* superuser. SAP patched the vulnerability last month, so organizations that have not applied the fix remain exposed.",
+    "chaosTwist": "Santa's naughty list has a new entry: someone forged a login pass to the ABAP sleigh and tried to take the reins as SAP*.",
+    "naughtyLevel": 4,
+    "category": "exploited-vulnerability",
+    "sources": [
+      {
+        "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+        "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+        "outlet": "Help Net Security"
+      },
+      {
+        "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+        "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+        "outlet": "SecurityWeek"
+      },
+      {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "outlet": "The Hacker News"
+      }
+    ]
+  }
+}
