@@ -1,0 +1,22 @@
+{
+  "day": 17,
+  "date": "2026-12-17",
+  "type": "news",
+  "frozenAt": "2026-12-17T13:12:14.545Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Abbott begins notifying people affected by cyberattack, reportedly impacting 14.5 million",
+    "summary": "Abbott has started sending breach notifications to people affected by a cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. Reports put the number of affected people at about 14.5 million. The source material does not describe the stolen data or how the attackers got in.",
+    "chaosTwist": "Santa's elves checked the naughty list twice, but someone still slipped millions of records into their sleigh sack.",
+    "naughtyLevel": 3,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+        "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+        "outlet": "SecurityWeek"
+      }
+    ]
+  }
+}
