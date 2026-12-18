@@ -1,0 +1,27 @@
+{
+  "day": 18,
+  "date": "2026-12-18",
+  "type": "news",
+  "frozenAt": "2026-12-18T12:51:46.656Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "1Password breach began with a fake job interview, exposing customer account records",
+    "summary": "An attacker used a stolen developer token to push unreviewed code to a 1Password production service and download customer account records. Responders rolled the service back before further damage. 1Password says it found no evidence that encrypted vaults or the keys protecting them were accessed.",
+    "chaosTwist": "The elf applied for a job at the password manager, but the interview was a trap, and the only thing vaulted that day was Santa's naughty list.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "outlet": "The Hacker News"
+      },
+      {
+        "title": "1Password links November security breach to fake job interview",
+        "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
