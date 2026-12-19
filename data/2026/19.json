@@ -1,0 +1,22 @@
+{
+  "day": 19,
+  "date": "2026-12-19",
+  "type": "news",
+  "frozenAt": "2026-12-19T21:23:40.941Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Alberta government cyberattack may affect about 350,000 people",
+    "summary": "The Canadian province of Alberta estimates that roughly 350,000 people could be affected by a recent cyberattack on its government systems. Officials say that figure may change as they review the leaked data and remove duplicate records. The exposed information may include names, birthdates, addresses and health details.",
+    "chaosTwist": "Even Santa's Naughty List couldn't keep track of this many records, so the elves have been asked to sort the duplicates before the sleigh departs.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+        "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+        "outlet": "DataBreaches.net"
+      }
+    ]
+  }
+}
