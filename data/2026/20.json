@@ -1,0 +1,22 @@
+{
+  "day": 20,
+  "date": "2026-12-20",
+  "type": "news",
+  "frozenAt": "2026-12-21T05:45:27.741Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 5,
+    "headline": "Eight actively exploited Mitel MiCollab flaws prompt CISA to order urgent patching",
+    "summary": "Mitel has detailed eight MiCollab vulnerabilities that attackers are actively exploiting. CISA has added all eight to its Known Exploited Vulnerabilities catalog and told federal civilian agencies to patch them within three days.",
+    "chaosTwist": "Santa's elves were told to patch their sleigh's phone system in three days flat, or the reindeer would be stuck on hold forever.",
+    "naughtyLevel": 4,
+    "category": "exploited-vulnerability",
+    "sources": [
+      {
+        "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+        "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+        "outlet": "SecurityWeek"
+      }
+    ]
+  }
+}
