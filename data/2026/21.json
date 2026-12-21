@@ -1,0 +1,22 @@
+{
+  "day": 21,
+  "date": "2026-12-21",
+  "type": "news",
+  "frozenAt": "2026-12-21T15:30:10.995Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Coinbase customers' KYC verification data stolen via hacked identity verifier AU10TIX",
+    "summary": "Coinbase says attackers who breached identity verification provider AU10TIX stole some customers' KYC (Know Your Customer) verification information. The exchange is one of the largest cryptocurrency platforms in the world. The report does not give a victim count in the excerpt.",
+    "chaosTwist": "The elves checked Coinbase's ID cards at the door, but the naughty list got past the bouncer by hacking the bouncer's clipboard.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "Coinbase data breach exposes customer KYC verification information",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
