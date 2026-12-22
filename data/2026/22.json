@@ -1,0 +1,32 @@
+{
+  "day": 22,
+  "date": "2026-12-22",
+  "type": "news",
+  "frozenAt": "2026-12-22T15:54:55.570Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "USPS confirms cyberattack after extortion group The Cabal claims it stole customer and staff data",
+    "summary": "The United States Postal Service has acknowledged a cybersecurity incident after The Cabal, a data theft extortion group, claimed it had taken customer, employee, and financial information. USPS told BleepingComputer the incident has been contained and its systems remain operational while the investigation continues.",
+    "chaosTwist": "Santa's mail sorters are not amused: the Cabal tried to deliver a stocking full of stolen data, but the elves at USPS sent it straight back.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "outlet": "BleepingComputer"
+      },
+      {
+        "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+        "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "outlet": "DataBreaches.net"
+      },
+      {
+        "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+        "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "outlet": "The Record"
+      }
+    ]
+  }
+}
