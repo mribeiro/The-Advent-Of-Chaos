@@ -1,0 +1,37 @@
+{
+  "day": 23,
+  "date": "2026-12-23",
+  "type": "news",
+  "frozenAt": "2026-12-23T19:01:43.514Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "Ivanti shuts down cloud ITSM platform after AI-driven attack exposes customer credentials",
+    "summary": "Ivanti suspended all commercial cloud environments of its IT service management platform after an AI-powered attack that first hit its Washington data center region and then spread to other environments. The intruders reached a database of customer credentials used to connect the platform to email, login systems and business applications. Microsoft later said the attackers used stolen credentials to sign in to customer Microsoft tenants with application secrets they created, so replacing the stolen credentials alone may not remove their access.",
+    "chaosTwist": "Even Santa's help desk went offline this year: the naughty elves got into the ticket system and left the sleigh keys in the wrong database.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+        "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+        "outlet": "Help Net Security"
+      },
+      {
+        "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+        "outlet": "DataBreaches.net"
+      },
+      {
+        "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+        "url": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
+        "outlet": "Infosecurity Magazine"
+      },
+      {
+        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "outlet": "The Hacker News"
+      }
+    ]
+  }
+}
