@@ -1,0 +1,22 @@
+{
+  "day": 24,
+  "date": "2026-12-24",
+  "type": "news",
+  "frozenAt": "2026-12-24T17:17:24.434Z",
+  "model": "claude-haiku-5-5",
+  "news": {
+    "notability": 7,
+    "headline": "KFC Japan warns up to 17.45 million customers affected by third-party data breach",
+    "summary": "KFC Japan disclosed that hackers breached a cloud-based data analytics service that the company uses with a third party. The intrusion exposed personal information of people who use the KFC app. The company says the breach could affect up to 17.45 million customers.",
+    "chaosTwist": "Even Santa's elves couldn't keep this bucket secure, and the naughty list now has a very crispy entry.",
+    "naughtyLevel": 4,
+    "category": "breach",
+    "sources": [
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "outlet": "BleepingComputer"
+      }
+    ]
+  }
+}
